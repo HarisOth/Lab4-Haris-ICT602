@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308063876681",
+    "project_id": "lab4-ict602-haris",
+    "storage_bucket": "lab4-ict602-haris.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308063876681:android:7265d57bb95c6187cf3198",
+        "android_client_info": {
+          "package_name": "com.example.lab4_ict602_haris"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd4HT5qjXzAeJge3w5mRgCQXQqij-7oDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
